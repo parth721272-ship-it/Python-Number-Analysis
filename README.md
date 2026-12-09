@@ -1,92 +1,51 @@
-# 🔢 Number Analysis Program
+# Number Analysis Program | Python
 
-## 📌 Description
+## Overview
 
-This is a simple Python program that:
+A beginner Python console program that accepts a start and end number, identifies whether each number is even or odd, and calculates the sum of the inclusive range.
 
-* Takes a range of numbers as input from the user
-* Identifies whether each number is **even** or **odd**
-* Calculates the **sum of all numbers** in the given range
+## Features
 
----
+- Accepts start and end values from the user.
+- Reorders the bounds if the start value is greater than the end value.
+- Classifies each integer as even or odd.
+- Calculates the sum of all integers in the selected range.
+- Handles non-integer input using exception handling.
 
-## 🚀 Features
+## Python Concepts
 
-* User input for start and end values
-* Even/Odd number detection
-* Displays results for each number
-* Calculates total sum of the range
-* Handles invalid input (optional version)
+- `input()` and `print()`
+- Integer conversion
+- `if/else` conditions
+- `for` loops and `range()`
+- Modulo operator (`%`)
+- Running totals
+- `try/except` error handling
 
----
+## Project Files
 
-## 🧾 Code Example
-
-```python
-try:
-    first = int(input("Enter the first number: "))
-    last = int(input("Enter the last number: "))
-
-    if first > last:
-        first, last = last, first
-
-    total_sum = 0
-
-    print("\nNumber Analysis:\n")
-    for num in range(first, last + 1):
-        if num % 2 == 0:
-            print(f"{num} is Even")
-        else:
-            print(f"{num} is Odd")
-
-        total_sum += num
-
-    print(f"\nSum of all numbers from {first} to {last} is: {total_sum}")
-
-except ValueError:
-    print("Please enter valid integers.")
+```text
+proj2/
+├── proj2.py
+└── README.md
 ```
 
----
+## Requirements
 
-## ▶️ How to Run
+Python 3. No external packages are required.
 
-1. Make sure you have Python installed
-2. Save the file as `number_analysis.py`
-3. Run the program:
+## Run
 
 ```bash
-python number_analysis.py
+python proj2.py
 ```
 
----
+Enter the first and last integers when prompted.
 
-## 🧪 Example
+## Example
 
-**Input:**
+For an input range from 1 to 5, the program classifies the values as odd/even and calculates a total of 15.
 
-```
-Enter the first number: 1
-Enter the last number: 5
-```
+## Author
 
-**Output:**
-
-```
-Number Analysis:
-
-1 is Odd
-2 is Even
-3 is Odd
-4 is Even
-5 is Odd
-
-Sum of all numbers from 1 to 5 is: 15
-```
-
----
-## 👨‍💻 Author
-
-Your Name : Parth Patel 
-
----
+Parth Patel
