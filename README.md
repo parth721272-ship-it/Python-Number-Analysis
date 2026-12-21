@@ -1,29 +1,19 @@
 # Number Analysis Program | Python
 
-## Overview
-
-A beginner Python console program that accepts a start and end number, identifies whether each number is even or odd, and calculates the sum of the inclusive range.
+## Project Overview
+A Python console program that accepts a range of integers, classifies each value as even or odd, and calculates the sum of the inclusive range.
 
 ## Features
-
 - Accepts start and end values from the user.
-- Reorders the bounds if the start value is greater than the end value.
-- Classifies each integer as even or odd.
-- Calculates the sum of all integers in the selected range.
-- Handles non-integer input using exception handling.
+- Reorders the bounds when the start is greater than the end.
+- Identifies even and odd numbers.
+- Calculates the range total.
+- Handles invalid non-integer input with exception handling.
 
-## Python Concepts
+## Skills Demonstrated
+Python input/output, integer conversion, conditions, loops, `range()`, modulo operator, running totals, and `try/except`.
 
-- `input()` and `print()`
-- Integer conversion
-- `if/else` conditions
-- `for` loops and `range()`
-- Modulo operator (`%`)
-- Running totals
-- `try/except` error handling
-
-## Project Files
-
+## Project Structure
 ```text
 proj2/
 ├── proj2.py
@@ -31,21 +21,19 @@ proj2/
 ```
 
 ## Requirements
-
 Python 3. No external packages are required.
 
-## Run
-
+## Run the Project
 ```bash
 python proj2.py
 ```
-
 Enter the first and last integers when prompted.
 
 ## Example
+For the range 1 to 5, the program identifies the odd/even values and calculates a total of **15**.
 
-For an input range from 1 to 5, the program classifies the values as odd/even and calculates a total of 15.
+## Learning Outcome
+Practised loops, conditional logic, numeric operations, and basic input validation.
 
 ## Author
-
 Parth Patel
