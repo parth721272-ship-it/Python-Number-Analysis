@@ -15,7 +15,7 @@ Python input/output, integer conversion, conditions, loops, `range()`, modulo op
 
 ## Project Structure
 ```text
-proj2/
+Python-Number-Analysis/
 ├── proj2.py
 └── README.md
 ```
